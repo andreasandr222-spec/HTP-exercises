@@ -4,9 +4,9 @@
 seconds = int(input("Δώσε τα δευτερόλεπτα: "))
 
 # Data processing
-hours = seconds // 3600
-minutes = (seconds % 3600) // 60
-remaining_seconds = seconds % 60
+hours = seconds // 3600  # Υπολογισμός των ωρών από τα δευτερόλεπτα.
+minutes = (seconds % 3600) // 60  # Υπολογισμός των λεπτών από τα δευτερόλεπτα που απομένουν μετά τον υπολογισμό των ωρών.
+remaining_seconds = seconds % 60  # Υπολογισμός των δευτερολέπτων που απομένουν μετά τον υπολογισμό των ωρών και λεπτών.
 
 # Data output
 print(f"{hours} ώρες, {minutes} λεπτά και {remaining_seconds} δευτερόλεπτα.")
